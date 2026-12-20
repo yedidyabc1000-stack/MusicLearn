@@ -14,7 +14,7 @@
 
 ## בנייה ב־GitHub Actions
 
-ה־workflow משתמש ב־JDK 11, ב־Gradle 7.5.1 וב־Android SDK Platform 33 / Build Tools 33.0.2. הפקודה היא:
+ה־workflow משתמש ב־JDK 17, ב־Gradle 7.5.1 וב־Android SDK Platform 33 / Build Tools 33.0.2. הפקודה היא:
 
 ```bash
 cd MusicBasics
