@@ -5,6 +5,7 @@ on:
     branches: [main]
     paths:
       - "MusicBasics-stage1.tar.xz"
+      - "MusicLearn-stage2-overlay.tar.xz"
       - ".github/workflows/android-apk.yml"
   workflow_dispatch:
 
@@ -41,6 +42,12 @@ jobs:
         run: |
           test -f MusicBasics-stage1.tar.xz
           tar -xJf MusicBasics-stage1.tar.xz
+
+      - name: Apply stage 2 source overlay
+        run: |
+          mkdir -p stage2-overlay
+          tar -xJf MusicLearn-stage2-overlay.tar.xz -C stage2-overlay
+          cp -R stage2-overlay/. MusicBasics/
 
       - name: Build debug APK
         working-directory: MusicBasics
