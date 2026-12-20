@@ -4,7 +4,7 @@ on:
   push:
     branches: [main]
     paths:
-      - "MusicBasics-stage1.zip"
+      - "MusicBasics-stage1.tar.xz"
       - ".github/workflows/android-apk.yml"
   workflow_dispatch:
 
@@ -37,8 +37,8 @@ jobs:
 
       - name: Extract Android project
         run: |
-          test -f MusicBasics-stage1.zip
-          unzip -q -o MusicBasics-stage1.zip
+          test -f MusicBasics-stage1.tar.xz
+          tar -xJf MusicBasics-stage1.tar.xz
 
       - name: Build debug APK
         working-directory: MusicBasics
