@@ -8,7 +8,7 @@
 
 ## הוספת קוד המקור למאגר
 
-יש להעלות את הקובץ `MusicBasics-stage1.zip` (הקובץ המצורף בשיחה) לשורש המאגר. הארכיון מכיל את תיקיית הפרויקט `MusicBasics/`.
+קוד המקור של שלב 1 נמצא במאגר בקובץ `MusicBasics-stage1.tar.xz`. הוא מכיל את תיקיית הפרויקט `MusicBasics/`.
 
 לאחר העלאתו, GitHub Actions יפעיל אוטומטית את תהליך הבנייה. אפשר גם להפעיל ידנית דרך Actions → Build installable Android APK → Run workflow.
 
