@@ -36,3 +36,8 @@ gradle --no-daemon assembleDebug
 ## שלבים שטרם הושלמו
 
 מנוע פסנתר/השמעת צלילים, אימון שמיעה, הרחבת תוכן השיעורים, בדיקות התקנה בפועל על Qin S1+, וחתימת release ייעודית.
+
+
+## Stage 2
+
+Added an offline two-octave virtual piano (C4–B5), keypad selection and playback, and a local synthesized piano-like sound engine. Stage 2 source overrides are stored in `MusicLearn-stage2-overlay.tar.xz` and applied during the GitHub Actions build. App version 0.2.0. The generated tones are piano-like synthesized samples rather than recordings of an acoustic piano.
